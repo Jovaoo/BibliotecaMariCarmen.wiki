@@ -7,8 +7,10 @@ Hem volgut que la pàgina web de la Biblioteca Mari Carmen sigui moderna i innov
 
 # Wireframes Web
 1. ## Landing Page
+![Captura de pantalla de 2024-04-18 19-55-00](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/60ad366a-f439-4c60-8fbf-670fe29a1ce0)
 
 2. ## Dashboard
+![Captura de pantalla de 2024-04-18 20-15-21](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/8832b3cc-df40-4521-9cc2-cc14c09e63ff)
 
 3. ## Detalls i Cerca Avançada
 
