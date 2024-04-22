@@ -16,7 +16,7 @@ Hem volgut que la pàgina web de la Biblioteca Mari Carmen sigui moderna i innov
 ![Captura de pantalla de 2024-04-22 16-01-59](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/fb4de517-300b-483a-bd12-183161ad9be5)
 
 
-# Diagrama relacional BBDD
+# Model relacional BBDD
 ![image](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/ec5d44d5-a694-4faa-b8de-bc1b242d0f09)
 
 # Paleta de colores
