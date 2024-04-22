@@ -16,6 +16,8 @@ Hem volgut que la pàgina web de la Biblioteca Mari Carmen sigui moderna i innov
 
 4. ## Administrador
 
+# Diagrama relacional BBDD
+![image](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/ec5d44d5-a694-4faa-b8de-bc1b242d0f09)
 
 # Paleta de colores
 
