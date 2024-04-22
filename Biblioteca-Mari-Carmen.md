@@ -23,7 +23,6 @@ Hem volgut que la pàgina web de la Biblioteca Mari Carmen sigui moderna i innov
 La elecció del color s'ha basat en la idea de tenir un web modern i adaptat als nous temps. Hem triat tons com el rosa fúcsia, associat amb la feminitat, la joventut, la passió i l'energia. També volíem transmetre un sentit de originalitat i entusiasme. Amb el color beig, volem transmetre calma i serenitat, el que considerem indispensable en un entorn com és una biblioteca. La resta de colors són bàsics, aportant un toc de neutralitat.
 
 
-
 ![PaletaBiblio](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/ba085224-0870-47fd-954e-7fb0d396c8c3)
 
 # Font family
