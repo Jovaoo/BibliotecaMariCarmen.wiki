@@ -13,8 +13,8 @@ Hem volgut que la pàgina web de la Biblioteca Mari Carmen sigui moderna i innov
 ![Captura de pantalla de 2024-04-18 20-15-21](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/8832b3cc-df40-4521-9cc2-cc14c09e63ff)
 
 3. ## Resultats çerca cataleg
+![Captura de pantalla de 2024-04-22 16-01-59](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/fb4de517-300b-483a-bd12-183161ad9be5)
 
-4. ## Administrador
 
 # Diagrama relacional BBDD
 ![image](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/ec5d44d5-a694-4faa-b8de-bc1b242d0f09)
