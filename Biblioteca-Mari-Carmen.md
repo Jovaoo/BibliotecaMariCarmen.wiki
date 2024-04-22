@@ -12,7 +12,7 @@ Hem volgut que la pàgina web de la Biblioteca Mari Carmen sigui moderna i innov
 2. ## Dashboard
 ![Captura de pantalla de 2024-04-18 20-15-21](https://github.com/Jovaoo/BibliotecaMariCarmen/assets/115980729/8832b3cc-df40-4521-9cc2-cc14c09e63ff)
 
-3. ## Detalls i Cerca Avançada
+3. ## Resultats çerca cataleg
 
 4. ## Administrador
 
