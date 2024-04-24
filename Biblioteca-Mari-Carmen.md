@@ -1,5 +1,5 @@
 Benvingut a Biblioteca Mari Carmen wiki!
-# Centre d' intéres 
+# Centre d'interés 
 
 Hem volgut que la pàgina web de la Biblioteca Mari Carmen sigui moderna i innovadora, triant un disseny minimalista per proporcionar la millor experiència possible a tots els usuaris que hi accedeixin. Ens hem inspirat en l'estètica de diverses pàgines web i hi hem afegit el nostre toc especial, buscant una combinació única que captivi els lectors des del primer clic. Amb un disseny net i una navegació fluida, aspirem a oferir un entorn virtual acollidor on els amants de la lectura puguin perdre's entre llibres i descobrir nous horitzons literaris.
 # Diagrama de Flux
